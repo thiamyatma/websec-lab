@@ -208,3 +208,14 @@ Project repository: [WEBSEC LAB](https://github.com/thiamyatma/websec-lab)
 ---
 
 *Built for hands-on learning, secure development practices, and web application security research.*
+
+## Application Screenshots
+
+### Home Page
+![WEBSEC LAB Home Page](docs/screenshots/home.png)
+
+### Registration Form
+![User Registration Form](docs/screenshots/registration.png)
+
+### Automated Tests
+![Pytest Results](docs/screenshots/tests.png)
