@@ -1,0 +1,101 @@
+
+/* ================================
+   WEBSEC LAB - AUTHENTIFICATION
+================================ */
+
+.auth-container {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 35px;
+    background: rgba(10, 20, 40, 0.92);
+    border: 1px solid #168cff;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 140, 255, 0.15);
+}
+
+.auth-container h2 {
+    color: #168cff;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.auth-container > p {
+    text-align: center;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.auth-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.auth-field label {
+    color: #dceaff;
+    font-weight: 600;
+}
+
+.auth-field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    color: #ffffff;
+    background: #101d32;
+    border: 1px solid #28466c;
+    border-radius: 6px;
+    outline: none;
+}
+
+.auth-field input:focus {
+    border-color: #168cff;
+    box-shadow: 0 0 8px rgba(22, 140, 255, 0.3);
+}
+
+.auth-field small {
+    color: #ff7777;
+    font-size: 13px;
+}
+
+.auth-button {
+    padding: 13px;
+    color: #ffffff;
+    background: #087ee5;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.auth-button:hover {
+    background: #0062b8;
+}
+
+.flash {
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.flash.success {
+    color: #8cffb1;
+    background: rgba(0, 180, 90, 0.12);
+}
+
+.flash.error {
+    color: #ff9999;
+    background: rgba(220, 40, 40, 0.12);
+}
+
+@media (max-width: 600px) {
+    .auth-container {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+}
